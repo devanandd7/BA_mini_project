@@ -1,0 +1,5 @@
+make a project using excel  , where i decided to make a Project Management Dashboard desktop app using pyqt-
+
+A simplified Gantt chart or task list to track project phases, assignments, deadlines, and completion status.
+
+Conditional Formatting (for progress bars), Data Validation (for status dropdowns).
